@@ -15,7 +15,7 @@ Custom Tekton pipelines and tasks for KubeRocketCI, aligned with the edp-tekton 
 
 ## Source Code
 
-* <https://github.com/epam/helm-helm-pipeline>
+* <https://github.com/KubeRocketCI/tmpl-helm-helm-pipeline>
 
 ## Values
 

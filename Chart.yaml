@@ -12,4 +12,4 @@ maintainers:
   - name: sergk
     url: https://github.com/SergK
 sources:
-  - https://github.com/epam/helm-helm-pipeline
+  - https://github.com/KubeRocketCI/tmpl-helm-helm-pipeline
